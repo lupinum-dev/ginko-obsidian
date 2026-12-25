@@ -1,88 +1,63 @@
-@import url("src/settings/settings.css");
-/* @import url("src/settings/resetModal.css"); */
+/* Plugin styles */
 
-.ginko-web-settings-indent {
-  margin-left: 24px;
+/* Settings tab */
+.framework-sync-settings .setting-item {
+  margin-top: 12px;
 }
 
-.ginko-web-settings-documentation ul {
-  margin-top: 8px;
-  margin-bottom: 16px;
+.framework-sync-settings .setting-item-name {
+  font-weight: 600;
 }
 
-.ginko-web-settings-documentation a {
-  color: var(--text-accent);
-  text-decoration: none;
-}
-
-.ginko-web-settings-documentation a:hover {
-  text-decoration: underline;
-}
-
-.ginko-web-settings-info-box {
-  padding: 12px 16px;
-  margin: 12px 0;
-  border-radius: 4px;
-  background-color: var(--background-secondary);
-}
-
-.ginko-web-settings-path-item {
-  margin: 8px 0;
-  font-family: var(--font-monospace);
-  font-size: 0.9em;
-}
-
-.ginko-web-settings-path-label {
+.framework-sync-settings .setting-item-description {
   color: var(--text-muted);
-  display: inline-block;
-  width: 120px;
+  margin-bottom: 8px;
 }
 
-.ginko-web-settings-path-value {
-  color: var(--text-normal);
-}
-
-.ginko-web-status-bar {
+/* Status bar */
+.framework-sync-statusbar {
   display: flex;
   align-items: center;
   gap: 4px;
-  padding: 0 8px;
 }
 
-.ginko-web-status-warning {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  color: var(--text-warning);
-}
-
-.ginko-web-status-success {
-  display: flex;
-  align-items: center;
-  gap: 4px;
-  color: var(--color-green);
-}
-
-.ginko-web-status-warning .lucide-alert-triangle {
+.framework-sync-statusbar-icon {
   width: 16px;
   height: 16px;
-  stroke-width: 2;
 }
 
-.ginko-web-status-success .lucide-check-circle {
-  width: 16px;
-  height: 16px;
-  stroke-width: 2;
+.framework-sync-statusbar-text {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 200px;
 }
 
-.ginko-web-status-warning .lucide {
+/* Modal styles */
+.framework-sync-modal .modal-title {
+  margin-bottom: 12px;
+}
+
+.framework-sync-modal .modal-content {
+  margin-bottom: 20px;
+}
+
+.framework-sync-modal .warning {
   color: var(--text-error);
-  --icon-size: var(--icon-size-m);
+  font-weight: 600;
+  margin-bottom: 12px;
 }
 
-.ginko-web-status-bar:hover .ginko-web-status-warning {
-  text-decoration: underline;
+.framework-sync-modal .path-display {
+  background-color: var(--background-secondary);
+  padding: 8px 12px;
+  border-radius: 4px;
+  margin-bottom: 16px;
+  word-break: break-all;
 }
 
-
-
+.framework-sync-modal .button-container {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}

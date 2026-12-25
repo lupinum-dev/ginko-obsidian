@@ -1,9 +1,10 @@
 {
-	"id": "ginko-web",
-	"name": "Ginko Web",
-	"version": "0.0.6",
-	"minAppVersion": "0.15.0",
-	"description": "Ginko Web is a plugin that allows you to publish your Obsidian notes to the web.",
-	"authorUrl": "https://www.lupinum.com",
-	"isDesktopOnly": true
+  "id": "ginko",
+  "name": "Ginko",
+  "author": "Lupinum",
+  "authorUrl": "https://www.lupinum.com",
+  "version": "0.1.11",
+  "minAppVersion": "0.15.9",
+  "description": "Converts a vault into Markdown for a Nuxt website. Archived and not maintained.",
+  "isDesktopOnly": true
 }

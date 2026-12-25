@@ -1,25 +1,27 @@
 {
   "compilerOptions": {
     "target": "ES6",
-    "lib": [
-      "DOM",
-      "ES5",
-      "ES6",
-      "ES7"
-    ],
+    "lib": ["DOM", "ES5", "ES6", "ES7", "ES2021"],
     "baseUrl": ".",
     "module": "ESNext",
     "moduleResolution": "node",
+    "paths": {
+      "@/*": ["src/*"],
+      "@core/*": ["src/core/*"],
+      "@fwk-ginko/*": ["src/frameworks/ginko/*"]
+    },
     "allowJs": true,
-    "allowSyntheticDefaultImports": true,
+    "strict": true,
     "strictNullChecks": true,
     "noImplicitAny": true,
     "importHelpers": true,
     "inlineSourceMap": true,
     "inlineSources": true,
-    "isolatedModules": true
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "isolatedModules": true,
+    "skipLibCheck": true
   },
-  "include": [
-    "**/*.ts"
-  ]
+  "include": ["**/*.ts"]
 }

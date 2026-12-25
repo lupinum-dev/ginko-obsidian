@@ -1,19 +1,21 @@
-import { defineConfig } from 'vitest/config'
-import vue from '@vitejs/plugin-vue'
-import * as path from 'path'
+// START-FILE: vitest.config.ts
+import * as path from 'node:path';
+// vue plugin removed as per original code
+import { defineConfig } from 'vitest/config';
 
 export default defineConfig({
-  plugins: [vue()],
+  plugins: [
+    // vue(), // Not used here
+  ],
   test: {
     globals: true,
-    environment: 'jsdom',
-    include: ['**/*.{test,spec}.{js,ts,jsx,tsx}'],
-    exclude: ['node_modules', '.git', '.github', '.vscode'],
-    setupFiles: ['./tests/setup.ts'],
-  },
-  resolve: {
+    environment: 'node',
+    exclude: ['ARHUVE/**', '**/node_modules/**', '**/dist/**', '**/build/**'],
     alias: {
       '@': path.resolve(__dirname, './src'),
-    },
-  },
-}) 
+      '@fwk-ginko': path.resolve(__dirname, './src/frameworks/ginko'), // Keep alias definition
+      '@core': path.resolve(__dirname, './src/core')
+    }
+  }
+});
+// END-FILE: vitest.config.ts
